@@ -1,0 +1,9 @@
+[
+  {
+    "id": "leader-reader-demo-pdf",
+    "title": "Leader Reader — Demo Kitap",
+    "author": "Leader Reader",
+    "format": "pdf",
+    "url": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/books/LeaderReader.pdf"
+  }
+]
