@@ -5,5 +5,12 @@
     "author": "Leader Reader",
     "format": "pdf",
     "url": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/books/LeaderReader.pdf"
+  },
+  {
+    "id": "leader-reader-demo-pdf-en",
+    "title": "Leader Reader — Demo Book",
+    "author": "Leader Reader",
+    "format": "pdf",
+    "url": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/books/LeaderReader-en.pdf"
   }
 ]

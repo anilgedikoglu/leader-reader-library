@@ -3,6 +3,7 @@
 Leader Reader uygulamasının "Ücretsiz Kitaplar" ekranında listelenecek EPUB ve PDF dosyaları bu depoda durur.
 
 - [Demo kitabı indir (PDF)](https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/books/LeaderReader.pdf)
+- [Demo book, English (PDF)](https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/books/LeaderReader-en.pdf)
 - [Katalog (JSON)](https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/catalog.json)
 
 ## Telif ve Kullanım Koşulları
