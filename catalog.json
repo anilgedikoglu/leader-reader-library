@@ -5,5 +5,13 @@
     "author": "Leader Reader",
     "format": "pdf",
     "url": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/books/LeaderReader.pdf"
+  },
+  {
+    "id": "douglas-adams-otostopcunun-galaksi-rehberi-kabalci",
+    "title": "Otostopçunun Galaksi Rehberi(Kabalcı)",
+    "author": "Douglas Adams",
+    "format": "epub",
+    "url": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/books/douglas-adams-otostopcunun-galaksi-rehberi-kabalci.epub",
+    "blob": "cf8ef6a73b250e6aaf13126bb0087ea78ec4a9c8"
   }
 ]
