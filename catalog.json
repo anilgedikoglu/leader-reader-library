@@ -18,20 +18,23 @@
     "title": "Kürk Mantolu Madonna",
     "author": "Sabahattin Ali",
     "format": "epub",
-    "url": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/books/kurk-mantolu-madonna.epub"
+    "url": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/books/kurk-mantolu-madonna.epub",
+    "cover": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/covers/kurk-mantolu-madonna.jpg"
   },
   {
     "id": "icimizdeki-seytan",
     "title": "İçimizdeki Şeytan",
     "author": "Sabahattin Ali",
     "format": "epub",
-    "url": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/books/icimizdeki-seytan.epub"
+    "url": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/books/icimizdeki-seytan.epub",
+    "cover": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/covers/icimizdeki-seytan.jpg"
   },
   {
     "id": "kuyucakli-yusuf",
     "title": "Kuyucaklı Yusuf",
     "author": "Sabahattin Ali",
     "format": "epub",
-    "url": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/books/kuyucakli-yusuf.epub"
+    "url": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/books/kuyucakli-yusuf.epub",
+    "cover": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/covers/kuyucakli-yusuf.jpg"
   }
 ]
