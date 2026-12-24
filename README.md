@@ -10,13 +10,15 @@ Katalogda kapaklı, Türkçe 50 eser bulunur. Türkçe/İngilizce demo kayıtlar
 
 24 Aralık 2026 seçkisi: mevcut üç roman korunarak 47 eser eklendi. Toplamda 38 roman, dört öykü, üç tiyatro eseri, üç deneme/anı ve iki şiir kitabı vardır. Öyküler roman olarak etiketlenmez.
 
-Yeni 47 EPUB ve kapak, [Müteferrika](https://muteferrika.pub/) yayıncısının kendi kaynağından alınmıştır. Dosyalar değiştirilmemiştir; içlerindeki başlık, yazar, künye ve telif bildirimleri korunur. Kapaklar hem katalogda hem EPUB'ın içinde bulunur.
+Yeni 47 EPUB'ın metin kaynağı [Müteferrika](https://muteferrika.pub/) yayıncısıdır. Kullanıcının isteğiyle yayıncının aynı tasarım ailesindeki kapakları yerine, her eserin gerçek bir yayımlanmış baskısının kapağı kullanılmıştır; kapaklar hem katalogda hem EPUB içinde aynıdır. Kapak sayfasının görsel oranı ve ilgili OPF metaverisi güncellenmiştir. Diğer dosya girdileri, eser metinleri, başlık, yazar ve kaynak künye sayfaları bayt bazında korunmuştur. Bu kapak seçimi, EPUB metninin görseli alınan basılı baskıyla aynı edisyon olduğunu göstermez. İki eserde kullanılan kapak, ilgili eseri de içeren birleşik baskıya aittir; ayrıntılar kaynak kaydındadır.
 
-Yayıncı, kendi dizgi, düzeltme, kapak ve künye katkılarından [CC0 ile feragat ettiğini](https://muteferrika.pub/telif/) açıklar. Kitap bazında kaynak, hak bildirimi, kontrol tarihi ve SHA-256 özetleri [sources.json](sources.json) dosyasındadır. Bu kayıt tüm ülkeler için telifsizlik garantisi değildir.
+Kaynak yayıncı, kendi dizgi, düzeltme ve künye katkılarından [CC0 ile feragat ettiğini](https://muteferrika.pub/telif/) açıklar. Sonradan eklenen basılı baskı kapakları bu CC0 bildirimi kapsamında değildir; ilgili hak sahiplerinin hakları saklıdır. Katalog sahibi bu kapakların kullanılmasını açıkça istemiş ve kapak izinlerini halledeceğini belirtmiştir. Bu beyan bağımsız bir hak sahipliği doğrulaması değildir. Kitap bazında metin kaynağı, yeni kapağın kaynak sayfası, kaynak/çıktı SHA-256 özetleri ve değişiklik kapsamı [sources.json](sources.json) dosyasındadır.
 
 ## Telif ve Kullanım Koşulları
 
 Bu katalogdaki e-kitaplardan ücretsiz yararlanabilir, dosyaları kişisel okuma amacıyla indirebilirsiniz. Ücretsiz erişim, telif hakkının devredildiği veya dosyaların serbestçe yeniden dağıtılabileceği anlamına gelmez. Her eserin varsa kendi lisansı ve telif bildirimi geçerlidir. Yeniden yükleme, yayımlama, dağıtma, değiştirme veya ticari kullanım için eserin lisansına, hak sahibinin iznine ve ilgili mevzuata uyulmalıdır. Kullanıcı, indirdiği dosyaları nasıl kullandığından ve yeniden paylaştığından sorumludur. Bir dosyayı indirip kullanarak bu koşullara uymayı kabul edersiniz. Bu koşullar, kanundan doğan hakları, istisnaları veya tarafların yasal sorumluluklarını ortadan kaldırmaz. Kataloğa yalnızca yayımlama hakkımız olan veya lisansı dağıtıma izin veren içerikler eklenir.
+
+Yeni kapak adresleri ve EPUB sürüm parametreleri önbellekteki eski kapakların yeni indirmelere taşınmasını önler. Önceden telefona indirilmiş kitaplar ve okuma ilerlemeleri değiştirilmez. Bu katalog güncellemesi için yeni uygulama sürümü gerekmez.
 
 ## Yeni kitap ekleme
 
