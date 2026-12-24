@@ -1,19 +1,5 @@
 [
   {
-    "id": "leader-reader-demo-pdf",
-    "title": "Leader Reader — Demo Kitap",
-    "author": "Leader Reader",
-    "format": "pdf",
-    "url": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/books/LeaderReader.pdf"
-  },
-  {
-    "id": "leader-reader-demo-pdf-en",
-    "title": "Leader Reader — Demo Book",
-    "author": "Leader Reader",
-    "format": "pdf",
-    "url": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/books/LeaderReader-en.pdf"
-  },
-  {
     "id": "kurk-mantolu-madonna",
     "title": "Kürk Mantolu Madonna",
     "author": "Sabahattin Ali",
