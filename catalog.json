@@ -5,7 +5,8 @@
     "author": "Sabahattin Ali",
     "format": "epub",
     "url": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/books/kurk-mantolu-madonna.epub",
-    "cover": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/covers/kurk-mantolu-madonna.jpg"
+    "cover": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/covers/kurk-mantolu-madonna.jpg",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/kurk-mantolu-madonna.json"
   },
   {
     "id": "icimizdeki-seytan",
@@ -13,7 +14,8 @@
     "author": "Sabahattin Ali",
     "format": "epub",
     "url": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/books/icimizdeki-seytan.epub",
-    "cover": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/covers/icimizdeki-seytan.jpg"
+    "cover": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/covers/icimizdeki-seytan.jpg",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/icimizdeki-seytan.json"
   },
   {
     "id": "kuyucakli-yusuf",
@@ -21,7 +23,8 @@
     "author": "Sabahattin Ali",
     "format": "epub",
     "url": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/books/kuyucakli-yusuf.epub",
-    "cover": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/covers/kuyucakli-yusuf.jpg"
+    "cover": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/covers/kuyucakli-yusuf.jpg",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/kuyucakli-yusuf.json"
   },
   {
     "id": "muteferrika-441",
@@ -34,7 +37,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/441/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.iskultur.com.tr/ask-i-memnu-halit-ziya-usakligil.aspx"
+    "coverSource": "https://www.iskultur.com.tr/ask-i-memnu-halit-ziya-usakligil.aspx",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-441.json"
   },
   {
     "id": "muteferrika-545",
@@ -47,7 +51,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/545/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://1000kitap.com/kitap/mai-ve-siyah--137032"
+    "coverSource": "https://1000kitap.com/kitap/mai-ve-siyah--137032",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-545.json"
   },
   {
     "id": "muteferrika-430",
@@ -60,7 +65,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/430/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/felatun-bey-ile-rakim-efendi/2885.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/felatun-bey-ile-rakim-efendi/2885.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-430.json"
   },
   {
     "id": "muteferrika-416",
@@ -73,7 +79,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/416/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/murebbiye/597409.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/murebbiye/597409.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-416.json"
   },
   {
     "id": "muteferrika-418",
@@ -86,7 +93,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/418/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/sipsevdi-5d41/421709.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/sipsevdi-5d41/421709.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-418.json"
   },
   {
     "id": "muteferrika-411",
@@ -99,7 +107,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/411/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/cadi-karton-kapak/651792.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/cadi-karton-kapak/651792.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-411.json"
   },
   {
     "id": "muteferrika-422",
@@ -112,7 +121,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/422/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/hakka-sigindik-karton-kapak/584322.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/hakka-sigindik-karton-kapak/584322.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-422.json"
   },
   {
     "id": "muteferrika-421",
@@ -125,7 +135,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/421/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/efsuncu-baba-ciltli/575300.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/efsuncu-baba-ciltli/575300.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-421.json"
   },
   {
     "id": "muteferrika-590",
@@ -138,7 +149,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/590/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.nezih.com.tr/karanfil-ve-yasemin-aciklamali-orijinal-metin"
+    "coverSource": "https://www.nezih.com.tr/karanfil-ve-yasemin-aciklamali-orijinal-metin",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-590.json"
   },
   {
     "id": "muteferrika-561",
@@ -151,7 +163,8 @@
     "genre": "Deneme",
     "source": "https://muteferrika.pub/kitap/561/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/saray-ve-otesi/595283.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/saray-ve-otesi/595283.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-561.json"
   },
   {
     "id": "muteferrika-431",
@@ -164,7 +177,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/431/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/acaibi-alem/539833.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/acaibi-alem/539833.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-431.json"
   },
   {
     "id": "muteferrika-438",
@@ -177,7 +191,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/438/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/arnavutlar-solyotlar-tarihe-mustenit-bir-roman/415136.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/arnavutlar-solyotlar-tarihe-mustenit-bir-roman/415136.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-438.json"
   },
   {
     "id": "muteferrika-446",
@@ -190,7 +205,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/446/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/bahtiyarlik/623661.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/bahtiyarlik/623661.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-446.json"
   },
   {
     "id": "muteferrika-426",
@@ -203,7 +219,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/426/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://ayrintiyayingrubu.com/turkce-klasik/bir-muadele-i-sevda"
+    "coverSource": "https://ayrintiyayingrubu.com/turkce-klasik/bir-muadele-i-sevda",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-426.json"
   },
   {
     "id": "muteferrika-471",
@@ -216,7 +233,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/471/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/demir-bey-yahut-inkisafi-esrar/617878.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/demir-bey-yahut-inkisafi-esrar/617878.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-471.json"
   },
   {
     "id": "muteferrika-472",
@@ -229,7 +247,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/472/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/diplomali-kiz/624993.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/diplomali-kiz/624993.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-472.json"
   },
   {
     "id": "muteferrika-475",
@@ -242,7 +261,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/475/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/dunyaya-ikinci-gelis-yahut-istanbulda-neler-olmus/658732.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/dunyaya-ikinci-gelis-yahut-istanbulda-neler-olmus/658732.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-475.json"
   },
   {
     "id": "muteferrika-476",
@@ -255,7 +275,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/476/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.iskultur.com.tr/durdane-hanim-sert-kapak.aspx"
+    "coverSource": "https://www.iskultur.com.tr/durdane-hanim-sert-kapak.aspx",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-476.json"
   },
   {
     "id": "muteferrika-428",
@@ -268,7 +289,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/428/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/eskiya-ininde/281924.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/eskiya-ininde/281924.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-428.json"
   },
   {
     "id": "muteferrika-487",
@@ -281,7 +303,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/487/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/fenni-bir-roman-yahut-amerika-doktorlari/617748.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/fenni-bir-roman-yahut-amerika-doktorlari/617748.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-487.json"
   },
   {
     "id": "muteferrika-420",
@@ -294,7 +317,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/420/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/gonul-bir-yel-degirmenidir-sevda-ogutur-ciltli/589718.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/gonul-bir-yel-degirmenidir-sevda-ogutur-ciltli/589718.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-420.json"
   },
   {
     "id": "muteferrika-491",
@@ -307,7 +331,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/491/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/gonullu/617744.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/gonullu/617744.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-491.json"
   },
   {
     "id": "muteferrika-493",
@@ -320,7 +345,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/493/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/gurcu-kizi-yahut-intikam/629287.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/gurcu-kizi-yahut-intikam/629287.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-493.json"
   },
   {
     "id": "muteferrika-494",
@@ -333,7 +359,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/494/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/hasan-mellah-yahut-sir-icinde-esrar-ahmet-midhat-efendi-butun-eserleri/617773.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/hasan-mellah-yahut-sir-icinde-esrar-ahmet-midhat-efendi-butun-eserleri/617773.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-494.json"
   },
   {
     "id": "muteferrika-501",
@@ -346,7 +373,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/501/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/haydut-montari/617722.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/haydut-montari/617722.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-501.json"
   },
   {
     "id": "muteferrika-503",
@@ -359,7 +387,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/503/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/henuz-17-yasinda/653562.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/henuz-17-yasinda/653562.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-503.json"
   },
   {
     "id": "muteferrika-424",
@@ -372,7 +401,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/424/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/kaderin-cilvesi/580260.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/kaderin-cilvesi/580260.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-424.json"
   },
   {
     "id": "muteferrika-415",
@@ -385,7 +415,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/415/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/kesik-bas/715711.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/kesik-bas/715711.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-415.json"
   },
   {
     "id": "muteferrika-423",
@@ -398,7 +429,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/423/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/kokotlar-mektebi/585900.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/kokotlar-mektebi/585900.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-423.json"
   },
   {
     "id": "muteferrika-425",
@@ -411,7 +443,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/425/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/mezarindan-kalkan-sehit/425178.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/mezarindan-kalkan-sehit/425178.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-425.json"
   },
   {
     "id": "muteferrika-427",
@@ -424,7 +457,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/427/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/mezarindan-kalkan-sehit-mutallaka/271920.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/mezarindan-kalkan-sehit-mutallaka/271920.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-427.json"
   },
   {
     "id": "muteferrika-206",
@@ -437,7 +471,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/206/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/osmanoflar/593286.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/osmanoflar/593286.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-206.json"
   },
   {
     "id": "muteferrika-567",
@@ -450,7 +485,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/567/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/suleyman-musli/520432.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/suleyman-musli/520432.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-567.json"
   },
   {
     "id": "muteferrika-571",
@@ -463,7 +499,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/571/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/taaffuf/617760.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/taaffuf/617760.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-571.json"
   },
   {
     "id": "muteferrika-419",
@@ -476,7 +513,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/419/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/utanmaz-adam/253701.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/utanmaz-adam/253701.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-419.json"
   },
   {
     "id": "muteferrika-417",
@@ -489,7 +527,8 @@
     "genre": "Roman",
     "source": "https://muteferrika.pub/kitap/417/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/olum-bir-kurtulus-mudur/557398.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/olum-bir-kurtulus-mudur/557398.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-417.json"
   },
   {
     "id": "muteferrika-134",
@@ -502,7 +541,8 @@
     "genre": "Şiir",
     "source": "https://muteferrika.pub/kitap/134/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/butun-siirleri/719545.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/butun-siirleri/719545.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-134.json"
   },
   {
     "id": "muteferrika-414",
@@ -515,7 +555,8 @@
     "genre": "Deneme",
     "source": "https://muteferrika.pub/kitap/414/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/cadi-cadi-carpiyor/314162.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/cadi-cadi-carpiyor/314162.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-414.json"
   },
   {
     "id": "muteferrika-42",
@@ -528,7 +569,8 @@
     "genre": "Öykü",
     "source": "https://muteferrika.pub/kitap/42/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/diyet/321147.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/diyet/321147.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-42.json"
   },
   {
     "id": "muteferrika-132",
@@ -541,7 +583,8 @@
     "genre": "Tiyatro",
     "source": "https://muteferrika.pub/kitap/132/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/esirler-cep-boy-tam-metin/505191.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/esirler-cep-boy-tam-metin/505191.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-132.json"
   },
   {
     "id": "muteferrika-26",
@@ -554,7 +597,8 @@
     "genre": "Öykü",
     "source": "https://muteferrika.pub/kitap/26/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/falaka/321145.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/falaka/321145.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-26.json"
   },
   {
     "id": "muteferrika-17",
@@ -567,7 +611,8 @@
     "genre": "Öykü",
     "source": "https://muteferrika.pub/kitap/17/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.cinaralti.com.tr/forsa"
+    "coverSource": "https://www.cinaralti.com.tr/forsa",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-17.json"
   },
   {
     "id": "muteferrika-505",
@@ -580,7 +625,8 @@
     "genre": "Deneme",
     "source": "https://muteferrika.pub/kitap/505/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/hikaye/458718.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/hikaye/458718.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-505.json"
   },
   {
     "id": "muteferrika-50",
@@ -593,7 +639,8 @@
     "genre": "Öykü",
     "source": "https://muteferrika.pub/kitap/50/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/pembe-incili-kaftan/321141.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/pembe-incili-kaftan/321141.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-50.json"
   },
   {
     "id": "muteferrika-412",
@@ -606,7 +653,8 @@
     "genre": "Tiyatro",
     "source": "https://muteferrika.pub/kitap/412/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/vatan-yahut-silistre/458791.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/vatan-yahut-silistre/458791.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-412.json"
   },
   {
     "id": "muteferrika-413",
@@ -619,7 +667,8 @@
     "genre": "Tiyatro",
     "source": "https://muteferrika.pub/kitap/413/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://dokuzyayinlari.com/kitap-737-ZAVALLI-COCUK.html"
+    "coverSource": "https://dokuzyayinlari.com/kitap-737-ZAVALLI-COCUK.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-413.json"
   },
   {
     "id": "muteferrika-145",
@@ -632,6 +681,7 @@
     "genre": "Şiir",
     "source": "https://muteferrika.pub/kitap/145/",
     "license": "Metin/dizgi: kaynak yayıncının CC0 bildirimi; yeni kapak hariç",
-    "coverSource": "https://www.kitapyurdu.com/kitap/simdi-sevisme-vakti-karton-kapak/598124.html"
+    "coverSource": "https://www.kitapyurdu.com/kitap/simdi-sevisme-vakti-karton-kapak/598124.html",
+    "metadata": "https://raw.githubusercontent.com/anilgedikoglu/leader-reader-library/main/metadata/muteferrika-145.json"
   }
 ]

@@ -1,17 +1,19 @@
 # Ücretsiz kitap kataloğu — devir teslim
 
 ## Ne yapıldı + değişen dosyalar
-- Demo kayıtları kaldırılmış, önceki üç roman korunmuş durumda. Toplam 50 Türkçe eser: 38 roman, dört öykü, üç tiyatro, üç deneme/anı, iki şiir.
-- Yeni 47 eserin benzer şablon kapakları gerçek yayımlanmış baskı kapaklarıyla değiştirildi. Katalog ve EPUB gömülü kapağı aynı; her kapak farklı. `catalog.json`, `books/` (47 EPUB), `covers/` (47 yeni baskı kapağı), `sources.json`, `README.md` güncellendi. Mevcut üç roman ve kimlikleri korunur.
-- Kapak sayfası görsel oranı ve OPF kapak/hak/değişiklik metaverisi güncellendi. Diğer bütün ZIP girdileri, kitap metinleri ve künye sayfaları kaynak dosyalarla bayt bazında aynı. Yeni kapakların CC0 olmadığı kaynak kaydında ayrıldı; kaynak/çıktı özetleri kayıtlı.
-- Gerçek uygulamanın ayrıştırıcı/kapak koduyla 51 test geçti; 50 EPUB, katalog ve gömülü kapaklar açıldı. 47 kapak başlık/yazar eşleşmesi görsel olarak incelendi. Önceki üç kitaba dokunulmadı.
+- Demo kayıtları kaldırıldı; üç eski roman korunarak 47 eser eklendi, toplam 50 Türkçe kitap. Yeni 47 eserde gerçek yayımlanmış baskı kapakları katalog ve EPUB içinde aynı; metinler korunur.
+- `metadata/` altında 50 tanıtım eklendi: konu, kısa editoryal tanıtım, 43 eserde kaynaklı okur yorumu özeti, toplam 88 doğrulanmış 1000Kitap/Goodreads puanı. 12 puan doğrulanamadı olarak işaretli; kişisel tekil notlar ve birleşik baskı puanları aktarılmadı. Kaynak bağlantıları/tarihleri ve varsa değerlendirme sayıları kayıtlı. `catalog.json` metadata bağlantıları ve `README.md` güncellendi.
+- Gerçek uygulamanın BookMeta ayrıştırıcısıyla 50 kayıt + iki kapsam testi (52), indirme/kayıt/çevrimdışı/bozuk veri/veri koruma ve açık-koyu Özet ekranı testleri (16) geçti. Değişen Dart dosyalarının analizi temiz.
+- Uygulama bağlantısı `C:/src/leaderreader/lib/{free_book_metadata,free_books,book_info}.dart`, regresyon `test/free_book_metadata_test.dart`. Yeni indirmede tanıtım saklanır; eski ücretsiz kitapta Özet açılınca eksik tanıtım tamamlanır. Var olan tanıtım, kitap, not ve ilerleme ezilmez.
 
 ## Yarım kalan
-- Telefonda önceden indirilmiş kitapların kapakları otomatik değiştirilmez; mevcut dosyalar ve okuma ilerlemeleri korunur.
+- Telefonun mevcut uygulama paketi yeni tanıtım bağlantısını içermez; sonraki derlemeye alınmalı. Yeni test/mağaza sürümü bu işte çıkarılmadı.
+- Az bilinen eserlerde doğrulanamayan 12 puan ve yeterli yorum bulunamayan yedi eser açıkça işaretli; tahmini veri girilmedi.
 
 ## Denenip olmayan ve nedeni
-- Bazı yayıncı görsel adresleri 404/DNS hatası verdi; aynı eserlerin başka doğrulanmış yayımlanmış baskı kapakları kullanıldı. Görsel üretilmedi veya şablon kapak hazırlanmadı.
+- Bazı aramalar aynı adlı farklı yazarı, kişisel puanı veya birleşik baskıyı getiriyordu; başlık/yazar/kapsam kontrolüyle elendi. Kaynak HTML başlığı yazım farkları, kısaltmalar ve bitişik yazımlar eser bazında doğrulandı.
+- İlk test yanıtları varsayılan Latin-1 ile kodlandığından Türkçe karakterler yazılamadı; fixture gerçek sunucudaki UTF-8 baytlarına çevrildi. Üretim kodu zaten UTF-8 okur.
 
 ## Sıradaki adım
-- Katalog güncellemesini kullanmak için Ücretsiz Kitaplar sayfasını yeniden aç. Yeni uygulama sürümü gerekmez; yeni indirmeler güncel EPUB ve kapakları alır.
-- Ücretsiz katalog yöneticiliği, premium/aile/arama akışları değiştirilmedi.
+- Sonraki uygulama derlemesine yukarıdaki dört Dart dosyasını dahil et. Gerçek telefonda ücretsiz yeni indirme ve önceden indirilmiş kitapta Özet, kaynak bağlantıları ve ilk indirmeden sonra çevrimdışı gösterimi doğrula.
+- Katalog/kapak güncellemesi için ayrıca uygulama sürümü gerekmez; tanıtım dosyası bağlantısı için yeni derleme gerekir. Ücretli/aile/arama ve katalog yöneticisi akışları değiştirilmedi.

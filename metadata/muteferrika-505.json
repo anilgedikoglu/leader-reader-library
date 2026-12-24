@@ -1,0 +1,51 @@
+{
+  "id": "muteferrika-505",
+  "title": "Hikâye",
+  "author": "Halit Ziya Uşaklıgil",
+  "language": "tr",
+  "genre": "Deneme",
+  "summary": "Halit Ziya'nın Hikâye'si, bir öykü derlemesi değil roman ve anlatı sanatı üzerine düşüncelerini içeren bir incelemedir. Batı edebiyatındaki gelişimden hareketle romantizm ve gerçekçiliği karşılaştırır, Türkçe anlatının durumunu tartışır. Yazarın kendi roman anlayışının oluşumunu görmek için önemli bir metindir.",
+  "backCover": "Roman nasıl yazılmalı, hayatla nasıl ilişki kurmalıdır? Genç Halit Ziya'nın edebiyat tartışmaları, daha sonra kuracağı roman dünyasının düşünsel arka planını gösterir.",
+  "backCoverNote": "Kısa tanıtım özeti; birebir arka kapak alıntısı değildir.",
+  "reviewsAreSummaries": true,
+  "ratings": [
+    {
+      "source": "1000Kitap",
+      "score": "8/10",
+      "url": "https://1000kitap.com/kitap/hikaye--17904",
+      "checkedAt": "2026-12-24",
+      "count": "47 değerlendirme"
+    },
+    {
+      "source": "Goodreads",
+      "score": "3.77/5",
+      "url": "https://www.goodreads.com/book/show/59854442",
+      "checkedAt": "2026-12-24",
+      "count": "22 değerlendirme"
+    }
+  ],
+  "reviews": [
+    {
+      "text": "İlgili değerlendirmelerde anlatı kuramı, gerçekçilik-romantizm karşılaştırması ve yazarın edebî tercihlerini anlama imkânı öne çıkarılıyor.",
+      "source": "1000Kitap · okur değerlendirmelerinin özeti",
+      "url": "https://1000kitap.com/kitap/hikaye--17904",
+      "isSummary": true
+    }
+  ],
+  "checkedOn": "Kaynak kontrolü: 24.12.2026. Puanlar zamanla değişebilir; kayıtlar farklı baskıları kapsayabilir.",
+  "sources": [
+    {
+      "label": "1000Kitap",
+      "url": "https://1000kitap.com/kitap/hikaye--17904"
+    },
+    {
+      "label": "Goodreads",
+      "url": "https://www.goodreads.com/book/show/59854442"
+    },
+    {
+      "label": "Baskı bilgisi",
+      "url": "https://www.kitapyurdu.com/kitap/hikaye/458718.html"
+    }
+  ],
+  "textBasis": "Kaynakların kısa, editoryal Türkçe özeti; özgün yorum veya yayınevi metni aynen kopyalanmamıştır."
+}

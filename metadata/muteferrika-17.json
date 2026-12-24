@@ -1,0 +1,51 @@
+{
+  "id": "muteferrika-17",
+  "title": "Forsa",
+  "author": "Ömer Seyfettin",
+  "language": "tr",
+  "genre": "Öykü",
+  "summary": "Türk denizcisi Kara Memiş, uzun yıllar süren esaretin ardından özgürlüğe ve memleketine kavuşma umudunu korur. Yaşlılığında bile denize bakarken taşıdığı beklenti, öykünün duygusal merkezidir. Ömer Seyfettin, bekleyiş, yurt özlemi ve direnme isteğini kısa bir anlatıda birleştirir.",
+  "backCover": "Yıllar geçse de sönmeyen bir memleket özlemi. Kara Memiş'in bekleyişi, özgürlük umudunun insanı hayata bağlayan gücünü anlatır.",
+  "backCoverNote": "Kısa tanıtım özeti; birebir arka kapak alıntısı değildir.",
+  "reviewsAreSummaries": true,
+  "ratings": [
+    {
+      "source": "1000Kitap",
+      "score": "8.1/10",
+      "url": "https://1000kitap.com/kitap/forsa--426181",
+      "checkedAt": "2026-12-24",
+      "count": "340 değerlendirme"
+    },
+    {
+      "source": "Goodreads",
+      "score": "3.55/5",
+      "url": "https://www.goodreads.com/book/show/16101584-forsa",
+      "checkedAt": "2026-12-24",
+      "count": "174 değerlendirme"
+    }
+  ],
+  "reviews": [
+    {
+      "text": "Okur yorumlarında yurt özlemi ve esaret-özgürlük karşıtlığının yarattığı duygusal etki öne çıkıyor. Kısa ve yalın anlatım özellikle beğeniliyor.",
+      "source": "1000Kitap · okur değerlendirmelerinin özeti",
+      "url": "https://1000kitap.com/kitap/forsa--426181",
+      "isSummary": true
+    }
+  ],
+  "checkedOn": "Kaynak kontrolü: 24.12.2026. Puanlar zamanla değişebilir; kayıtlar farklı baskıları kapsayabilir.",
+  "sources": [
+    {
+      "label": "1000Kitap",
+      "url": "https://1000kitap.com/kitap/forsa--426181"
+    },
+    {
+      "label": "Goodreads",
+      "url": "https://www.goodreads.com/book/show/16101584-forsa"
+    },
+    {
+      "label": "Baskı bilgisi",
+      "url": "https://www.cinaralti.com.tr/forsa"
+    }
+  ],
+  "textBasis": "Kaynakların kısa, editoryal Türkçe özeti; özgün yorum veya yayınevi metni aynen kopyalanmamıştır."
+}

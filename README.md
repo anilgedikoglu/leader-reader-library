@@ -20,6 +20,14 @@ Bu katalogdaki e-kitaplardan ücretsiz yararlanabilir, dosyaları kişisel okuma
 
 Yeni kapak adresleri ve EPUB sürüm parametreleri önbellekteki eski kapakların yeni indirmelere taşınmasını önler. Önceden telefona indirilmiş kitaplar ve okuma ilerlemeleri değiştirilmez. Bu katalog güncellemesi için yeni uygulama sürümü gerekmez.
 
+## Kitap tanıtımları
+
+50 kitabın konu ve kısa tanıtım verileri `metadata/<id>.json` dosyalarındadır; katalogdaki `metadata` alanı bu dosyaya bağlanır. Metinler kısa editoryal özetlerdir; birebir yayınevi arka kapakları veya okur alıntıları değildir. 43 eserde doğrulanmış okur değerlendirmelerinin özeti bulunur. Diğerlerinde yeterli bağımsız yorum bulunamadığı açıkça belirtilir.
+
+1000Kitap ve Goodreads için toplam 88 puan doğrulandı; 12 kaynak/eser eşleşmesinde bağımsız puan doğrulanamadı. Eksik puanlar sayısal sıfırla doldurulmaz. Her puanın kaynak adresi ve kontrol tarihi; varsa değerlendirme sayısı saklanır. Puan, aynı eserin farklı basılı baskılarını kapsayabilir. Birleşik baskı veya aynı adlı başka yazarın kitabının puanı aktarılmaz. Öykü derlemelerinin kapsamı, ücretsiz tek öykü dosyasıyla aynı olmayabilir.
+
+Tanıtımlar 24 Aralık 2026 tarihinde erişilen kaynaklardan derlendi; puanlar değişebilir. Uygulamadaki `free_book_metadata.dart` bağlantısı yeni indirmede tanıtımı da yerelde saklar. Önceden ücretsiz indirilmiş bir kitabın tanıtımı yoksa Özet açılırken tamamlanır; mevcut kullanıcı tanıtımı ve okuma ilerlemesi korunur. Bu bağlantı yeni uygulama derlemesine dahildir; eski uygulama paketleri yalnız katalog alanı eklenmesiyle tanıtım dosyalarını okuyamaz.
+
 ## Yeni kitap ekleme
 
 1. GitHub'da bu depoda `books/` klasörünü aç.
